@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "editkit"
+version = "0.1.0"
+description = "Small command-line tools for video editors: timecodes, subtitles, export presets, silence detection."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["video", "editing", "ffmpeg", "timecode", "subtitles"]
+
+[project.scripts]
+editkit = "editkit.cli:main"
+
+[tool.setuptools]
+packages = ["editkit"]
